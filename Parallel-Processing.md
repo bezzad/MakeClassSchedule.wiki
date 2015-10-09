@@ -40,13 +40,13 @@ Optimally, the speed-up from parallelization would be linear—doubling the numb
 
 The potential speed-up of an algorithm on a parallel computing platform is given by [Amdahl's law](https://en.wikipedia.org/wiki/Amdahl%27s_law), originally formulated by [Gene Amdahl](https://en.wikipedia.org/wiki/Gene_Amdahl) in the 1960s.[1](https://en.wikipedia.org/wiki/Parallel_computing#cite_note-10) It states that a small portion of the program which cannot be parallelized will limit the overall speed-up available from parallelization. Any large mathematical or engineering problem will typically consist of several parallelizable parts and several non-parallelizable (sequential) parts. This relationship is given by the equation:
 
-    `S = 1 / (1-P)`
+    S = 1 / (1-P)
 
 Where **S** is the speed-up of the program (as a factor of its original sequential runtime), and **P** is the fraction that is parallelizable. If the sequential portion of a program is 10% of the runtime, we can get no more than a 10× speed-up, regardless of how many processors are added. This puts an upper limit on the usefulness of adding more parallel execution units. "When a task cannot be partitioned because of sequential constraints, the application of more effort has no effect on the schedule. The bearing of a child takes nine months, no matter how many women are assigned."[2](http://en.wikipedia.org/wiki/Parallel_computing#cite_note-11)
 
 [Gustafson's law](http://en.wikipedia.org/wiki/Gustafson%27s_law) is another law in computing, closely related to Amdahl's law. It can be formulated as:
 
-    `S(P) = P - α*( P - 1 )`
+    S(P) = P - α*( P - 1 )
 
 where **P** is the number of processors, **S** is the speed-up, and **α** the non-parallelizable part of the process.[3](http://en.wikipedia.org/wiki/Parallel_computing#cite_note-12)
 Amdahl's law assumes a fixed problem size and that the size of the sequential section is independent of the number of processors, whereas Gustafson's law does not make these assumptions.
