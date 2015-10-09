@@ -1,0 +1,7 @@
+If you have professor data (Export button light's is ON  ![Export_Normal.png](https://raw.githubusercontent.com/Behzadkhosravifar/MakeClassSchedule/master/src/MakeClassSchedule/Resources/Help/MCS_Help/Export_Normal.png)) and you want to export that, click on Export button from under the Professor button in main form. then enter path for save professor data in excel file.
+* if your professor database is empty then Export button like this is: ![Export_Disable.png](https://raw.githubusercontent.com/Behzadkhosravifar/MakeClassSchedule/master/src/MakeClassSchedule/Resources/Help/MCS_Help/Export_Disable.png)
+ 
+One sample of professor data in Excel file:
+![ProfessorXLS.jpg](https://raw.githubusercontent.com/Behzadkhosravifar/MakeClassSchedule/master/src/MakeClassSchedule/Resources/Help/MCS_Help/ProfessorXLS.jpg)
+
+You can Import this data every time when you need to that, by Import button ![Import_Normal.png](https://raw.githubusercontent.com/Behzadkhosravifar/MakeClassSchedule/master/src/MakeClassSchedule/Resources/Help/MCS_Help/Import_Normal.png).
