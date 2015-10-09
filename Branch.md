@@ -3,7 +3,7 @@
 [1]: http://behzadkhosravifar.github.io/MakeClassSchedule/
 --------------------
 
-The Branch class has an ID, Education Course Name and Education Degree. It also contains a list of course that a branch included.
+The **Branch** class has an ID, Education Course Name and Education Degree. It also contains a list of course that a branch included.
 
 ![Branch.jpg](https://raw.githubusercontent.com/Behzadkhosravifar/MakeClassSchedule/master/src/MakeClassSchedule/Resources/Help/MCS_Help/Branch.jpg)
 
