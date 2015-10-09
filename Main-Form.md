@@ -14,3 +14,6 @@ In first run, you can see the Main form like following form:
 After the data enter all parts, will form the figure below.
 
 ![Main Form](https://raw.githubusercontent.com/Behzadkhosravifar/MakeClassSchedule/master/src/MakeClassSchedule/Resources/Help/MCS_Help/MakeClassSchedule.jpg)
+
+
+* Enabled all Export buttons.
