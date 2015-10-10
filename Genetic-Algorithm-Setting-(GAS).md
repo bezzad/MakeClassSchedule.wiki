@@ -17,7 +17,7 @@ That shows by click on ![GAS_Button.JPG](https://raw.githubusercontent.com/Behza
 Components of this window is as follow:
  
  
- ### Define Schedule Prototype
+### Define Schedule Prototype
 
 	* Number of Crossover Points (Default value: 5). Concept is that you want chromosomes during crossover a few points are combined.
 
