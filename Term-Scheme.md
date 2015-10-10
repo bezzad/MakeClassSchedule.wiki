@@ -1,6 +1,6 @@
 # [![Make Class Schedule](https://raw.githubusercontent.com/Behzadkhosravifar/MakeClassSchedule/master/src/MakeClassSchedule/Resources/Help/MCS_Help/HelpHeader.png)][1]
 
-[1]: http://behzadkhosravifar.github.io/MakeClassSchedule/
+[1]: https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Welcome-to-the-Make-Class-Schedule
 --------------------
 
 The **Term Scheme** relationship between the course and branch. In other words, shows what courses each Term to what a branch is presented.
