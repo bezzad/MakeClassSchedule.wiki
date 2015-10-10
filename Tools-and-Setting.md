@@ -9,7 +9,7 @@ By click on ![app.png](https://raw.githubusercontent.com/Behzadkhosravifar/MakeC
 
 This form has two parts, one part for Setting and second is for Tools. 
 
-The Setting have features for Genetic Algorithm Optimization. As you can see in the picture, that include:
+The **Setting** have features for Genetic Algorithm Optimization. As you can see in the picture, that include:
  
 *  `Display Realtime Genetic Algorithm Processing in DataGridView` :  
 	> If you checked this item, then shows every detected new optimal results on Result form. This operate has graphical drawing as real time. But this feature maybe reduce algorithm speed.
@@ -28,7 +28,7 @@ The Setting have features for Genetic Algorithm Optimization. As you can see in 
  
 *  `Genetic Algorithm Settings`
  
-The Tools Include:
+The **Tools** Include:
  
 *  Change Classroom data according by rooms form and shows in that
 *  Show result in classrooms schedule form
