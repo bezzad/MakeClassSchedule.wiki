@@ -32,13 +32,13 @@
         + [Genetic Algorithm Setting (GAS)](https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Genetic-Algorithm-Setting-(GAS))
       - **Tools**
         - [Change Rooms Schedule](https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Change-Rooms-Schedule)
-          + [Export to Excel file in Room form](https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Export-to-Excel-file-in-Room-form.xls)
+          + [Export to Excel file in Room form](https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Export-to-Excel-file-in-Room-form)
         - [Show Classrooms Schedule](https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Show-Classrooms-Schedule)
-          + [Export to Excel file in Classroom form](https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Export-to-Excel-file-in-Classroom-form.xls)
+          + [Export to Excel file in Classroom form](https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Export-to-Excel-file-in-Classroom-form)
         - [Show Groups Schedule](https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Show-Groups-Schedule)
-          + [Export to Excel file in Group form](https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Export-to-Excel-file-in-Group-form.xls)
+          + [Export to Excel file in Group form](https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Export-to-Excel-file-in-Group-form)
         - [Show Professors Schedule](https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Show-Professors-Schedule)
-          + [Export to Excel file in Professor form](https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Export-to-Excel-file-in-Professor-form.xls)
+          + [Export to Excel file in Professor form](https://github.com/Behzadkhosravifar/MakeClassSchedule/wiki/Export-to-Excel-file-in-Professor-form)
 
 * **Using Menu Bar**
   - **File**
