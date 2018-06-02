@@ -4,7 +4,7 @@
 The **Course** class has an ID, Term Number,  In Requisite Course ID, Pre Requisite Course ID, Theory Unit No, Practical Unit No, Type of Course, Name, and Course Code.
 Before you enter the course information page you are looking to branch select. for this work click on "Courses" button in front of any branch to see that branch Courses data.
 
-![Select Academic Field for Course.jpg](https://raw.githubusercontent.com/Behzadkhosravifar/MakeClassSchedule/master/src/MakeClassSchedule/Resources/Help/MCS_Help/Select Academic Field for Course.jpg)
+![aCourse.jpg](https://raw.githubusercontent.com/Behzadkhosravifar/MakeClassSchedule/master/src/MakeClassSchedule/Resources/Help/MCS_Help/Select Academic Field for Course.jpg)
 
 After click on button "Courses" you must look this form:
 
