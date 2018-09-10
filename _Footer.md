@@ -1,1 +1,1 @@
-Copyright ©2018 [juttshehzad90@gmail.com) All Rights Reserved.
+Copyright ©2018 [Bezzad khosrover@gmail.com) All Rights Reserved.
